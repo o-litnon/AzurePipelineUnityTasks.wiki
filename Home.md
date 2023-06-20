@@ -12,7 +12,7 @@ The base commands execute using the [UnityHub](https://docs.unity3d.com/2020.1/D
 
 If [code coverage](https://docs.unity3d.com/Packages/com.unity.testtools.codecoverage@1.2/manual/index.html) is installed in your project:
 - The [EditorTest](Unity/Task_EditorTest.yaml) Task includes arguments for capturing the coverage results.
-- [After](https://github.com/o-litnon/AzurePipelineUnityTasks/Unity/Tasks_SetupTestBuild.yaml) the tests are concluded:
+- [After](https://github.com/o-litnon/AzurePipelineUnityTasks/blob/main/Unity/Tasks_SetupTestBuild.yaml) the tests are concluded:
   - The results will be [published](https://learn.microsoft.com/en-us/azure/devops/pipelines/tasks/reference/publish-test-results-v2).
   - The coverage will be [published](https://learn.microsoft.com/en-us/azure/devops/pipelines/tasks/reference/publish-code-coverage-results-v2).
 
@@ -35,14 +35,14 @@ resources:
 ```
 
 Step 5: Reference the templates by using the name of the resource repository 
-- template: [Git/Task_Clean.yaml](https://github.com/o-litnon/AzurePipelineUnityTasks/Git/Task_Clean.yaml)@templates
+- template: [Git/Task_Clean.yaml](https://github.com/o-litnon/AzurePipelineUnityTasks/blob/main/Git/Task_Clean.yaml)@templates
 
 (or without the @templates postfix if the files exist locally)
 
 # Example
-Example [pipeline](https://github.com/o-litnon/AzurePipelineUnityTasks/azure-pipelines.yml) using:
-- [Git/Task_Clean.yaml](https://github.com/o-litnon/AzurePipelineUnityTasks/Git/Task_Clean.yaml)
-- [Unity/Tasks_SetupTestBuild.yaml](https://github.com/o-litnon/AzurePipelineUnityTasks/Unity/Tasks_SetupTestBuild.yaml)
+Example [pipeline](https://github.com/o-litnon/AzurePipelineUnityTasks/blob/main/azure-pipelines.yml) using:
+- [Git/Task_Clean.yaml](https://github.com/o-litnon/AzurePipelineUnityTasks/blob/main/Git/Task_Clean.yaml)
+- [Unity/Tasks_SetupTestBuild.yaml](https://github.com/o-litnon/AzurePipelineUnityTasks/blob/main/Unity/Tasks_SetupTestBuild.yaml)
 ```
 variables:
   projectPath: path/to/project
@@ -80,4 +80,4 @@ stages:
             - windows-il2cpp
 ```
 
-![Example](https://github.com/o-litnon/AzurePipelineUnityTasks/Example.png)
+![Example](https://github.com/o-litnon/AzurePipelineUnityTasks/blob/main/Example.png)
